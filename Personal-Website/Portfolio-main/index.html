@@ -1424,7 +1424,7 @@ footer .developer:hover {
                     </a>
                 </div>
                 <div class="download-container">
-                    <button class="download-btn" onclick="downloadResume(event)">Download CV</button>
+                    <button class="download-btn" onclick="downloadResume(event)" >Download CV</button>
                 </div>
             </div>
 
@@ -1715,7 +1715,14 @@ footer .developer:hover {
                                             Salesforce Trailhead modules <br>
                                             Salesforce Fundamentals <br>
                                             Organizational Setup <br>
-                                    
+                                            Relationship & Process Automation <br>
+                                            Types Of Flows & Security <br>
+                                            Apex, Testing & Debugging <br>
+                                            VS Code Setup & CLI Setup <br>
+                                            Lightning Web Components (LWC) & API <br>
+                                            Super Badge - Apex Specialist <br>
+                                            Super Badge - Process Automation Specialist <br>
+                                            Super Badge - Developer Super Set</p>
                                         </div>
                                     </div>
                                 </div>
@@ -1776,7 +1783,7 @@ footer .developer:hover {
         </div>
     </main>
     <footer class="footer">
-        <p>&copy; 2024 | All Rights Reserved | Designed and Developed by <span class="developer">Logesh.</span></p>
+        <p>&copy; 2025 | All Rights Reserved | Designed and Developed by <span class="developer">Logesh.</span></p>
     </footer>
     
    <!-- Back-to-Top Button -->
@@ -1805,12 +1812,16 @@ footer .developer:hover {
         }, 600);
 
         // Resume Download
-        let link = document.createElement("a");
-        link.href = "src/Logesh N Software Engineer.pdf"; // Change to actual file path
-        link.download = "Logesh N Software Engineer.pdf";
-        document.body.appendChild(link);
-        link.click();
-        document.body.removeChild(link);
+     // Open Resume in a New Tab and Allow Download
+window.open("src/Logesh Software Engineer.pdf", "_blank");
+
+// let link = document.createElement("a");
+// link.href = "src/Logesh Software Engineer.pdf";
+// link.download = "Logesh Software Engineer.pdf";
+// document.body.appendChild(link);
+// link.click();
+// document.body.removeChild(link);
+
     }
 
     // profileimage animation 
